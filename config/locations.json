@@ -1,0 +1,29 @@
+{
+  "date_range": {
+    "start_year": 2022,
+    "end_year": 2024
+  },
+  "locations": [
+    {
+      "name": "Albuquerque",
+      "openaq_location_id": 2178,
+      "noaa_station_id": "72365023050",
+      "timezone": "America/Denver",
+      "active": true
+    },
+    {
+      "name": "Denver",
+      "openaq_location_id": 2168,
+      "noaa_station_id": "72565003017",
+      "timezone": "America/Denver",
+      "active": true
+    },
+    {
+      "name": "Phoenix",
+      "openaq_location_id": 2198,
+      "noaa_station_id": "72278023183",
+      "timezone": "America/Phoenix",
+      "active": true
+    }
+  ]
+}
