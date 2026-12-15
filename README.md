@@ -95,7 +95,7 @@ Because `data/raw/`, `data/processed/`, `logs/`, and `.venv/` are ignored in Git
 
 1. **Clone the repository and open it in VS Code:**
    ```bash
-   git clone <YOUR_GITHUB_REPOSITORY_URL>
+   git clone https://github.com/Taye-Xhaka34/pm25-bigdata-pipeline.git
    cd pm25-bigdata-pipeline
    ```
 
